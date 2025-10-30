@@ -1,0 +1,14 @@
+:root{
+  --bg:#0E0E10; --surface1:#151518; --surface2:#1A1A1F; --border:#2A2A30;
+  --fg:#EDEDEF; --fg-2:#B8B8BE; --fg-3:#8C8C92; --inverse:#0B1211;
+  --accent:#59D2C8; --accent-600:#3FB9AF; --accent-700:#2EA59B; --accent-400:#79E1D9;
+  --success:#3CCB7A; --warning:#E7B04A; --danger:#F16565;
+  --radius-sm:8px; --radius-md:12px; --radius-lg:16px; --radius-xl:24px;
+  --shadow-e0:none;
+  --shadow-e1:0 1px 0 rgba(255,255,255,.02), 0 1px 2px rgba(0,0,0,.30);
+  --shadow-e2:0 4px 12px rgba(0,0,0,.35);
+  --shadow-e3:0 16px 36px rgba(0,0,0,.45);
+  --ease-std:cubic-bezier(.2,.8,.2,1); --ease-in:cubic-bezier(.18,1,.22,1); --ease-out:cubic-bezier(.4,0,1,1);
+  --dur-tap:100ms; --dur-hover:180ms; --dur-modal:260ms;
+  --ring-focus:0 0 0 2px rgba(89,210,200,.55);
+}
